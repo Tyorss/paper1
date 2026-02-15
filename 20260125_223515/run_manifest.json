@@ -1,0 +1,21 @@
+{
+  "run_id": "20260125_223515",
+  "manager_cik": "0001067983",
+  "start_report_date": "2013-06-30",
+  "end_report_date": "2024-12-31",
+  "merge_small_amendments": true,
+  "top_n": 20,
+  "min_request_interval": 0.2,
+  "value_unit_switch_date": "2023-01-03",
+  "outputs": [
+    "filings_all_13f.csv",
+    "filings_parse_audit.csv",
+    "holdings_all.csv",
+    "portfolio_summary.csv",
+    "qoq_changes.csv",
+    "quarter_selection_audit.csv",
+    "sanity_flags.csv",
+    "top_buys_sells.csv",
+    "top_holdings_by_quarter.csv"
+  ]
+}
